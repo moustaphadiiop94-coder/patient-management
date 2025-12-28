@@ -1,0 +1,9 @@
+### GRPC request
+GRPC localhost:9001/BillingService/CreateBillingAccount
+
+{
+  "patientId": "12334",
+  "name": "Moustapha diop",
+  "email": "moustapha@email.com"
+}
+###
